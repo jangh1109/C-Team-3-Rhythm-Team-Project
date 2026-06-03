@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Rhythm/Rythm.vcxproj" Id="fdaf2f42-ee54-4519-8432-3ec0fdde2d7f" />
+</Solution>
